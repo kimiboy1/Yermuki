@@ -1,0 +1,9 @@
+Yermuki 1.0.0 Alpha — source tree
+
+src/main.c          UI, input, audio, video, settings
+src/core_loader.c   Load saturn_engine.dll (libretro API)
+src/font8.h         Bitmap font
+include/            libretro.h and related headers
+
+Build: see CMakeLists.txt or build_mingw.sh
+Runtime needs: SDL2.dll + cores/saturn_engine.dll (not built from this tree)

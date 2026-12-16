@@ -1,0 +1,4 @@
+Yermuki frontend Copyright (C) kimi
+Includes a libretro-compatible Saturn engine under GPLv2.
+Source for the engine: libretro beetle-saturn-libretro / Mednafen-derived.
+UI does not display third-party branding; keep this file when redistributing.
